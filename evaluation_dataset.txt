@@ -1,0 +1,21 @@
+# NASA Mission Intelligence - Evaluation Dataset
+#
+# Format:
+#   Q: <question>
+#   GT: <optional short expected answer / key points>
+# Blank lines separate samples.
+
+Q: What were the main problems Apollo 13 encountered after launch, and what immediate actions did the crew and Mission Control take?
+GT: Oxygen tank failure/explosion led to loss of oxygen and electrical power; crew powered down the Command Module, used the Lunar Module as a lifeboat, and focused on conserving power/consumables while planning a free-return trajectory.
+
+Q: How did the Apollo 13 crew address the carbon dioxide buildup problem, and what equipment did they improvise?
+GT: They used a makeshift adapter to connect Command Module LiOH canisters to the Lunar Module system (the “mailbox” style workaround) to scrub CO2.
+
+Q: During Apollo 11, what were the descent and landing issues mentioned for the Lunar Module, and how were they handled?
+GT: Computer alarms and limited fuel/landing site hazards were managed via guidance/computer procedures and manual flying to a safer landing area; callouts included remaining fuel time.
+
+Q: In the Challenger (STS-51L) accident analysis, what component failure is most associated with the cold-weather launch conditions, and why did temperature matter?
+GT: Solid Rocket Booster joint O-ring seal failure (and joint rotation/blow-by) is linked with low temperatures reducing O-ring resiliency and sealing performance.
+
+Q: What communications or procedural challenges show up repeatedly in mission operations transcripts during time-critical phases (e.g., launch, landing, emergencies)?
+GT: High workload, rapid callouts, strict checklist discipline, concise comm loops, and frequent confirmations/reads-backs; difficulty maintaining shared situational awareness under time pressure.

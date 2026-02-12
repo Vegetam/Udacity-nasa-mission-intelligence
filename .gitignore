@@ -1,0 +1,50 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.cache/
+.ipynb_checkpoints/
+
+# ---- Virtual envs ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- IDE / editor ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Secrets / env ----
+.env
+.env.*
+*.pem
+*.key
+
+# ---- Streamlit ----
+.streamlit/secrets.toml
+.streamlit/*.toml
+
+# ---- ChromaDB persistence (rebuildable) ----
+chromadb/
+chroma/
+*.sqlite3
+
+# ---- Logs ----
+*.log
