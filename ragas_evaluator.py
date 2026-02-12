@@ -1,8 +1,10 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 from dataclasses import dataclass
+from datetime import datetime, timezone
 from typing import Dict, List, Optional, Tuple
 
 from openai import AsyncOpenAI
@@ -203,6 +205,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--top-k", type=int, default=6)
     p.add_argument("--answer-model", default="gpt-5.1-chat-latest")
     p.add_argument("--eval-llm-model", default="gpt-4o-mini")
+    p.add_argument("--output", default="evaluation_results.json", help="Path to save evaluation results JSON")
     return p
 
 
@@ -225,6 +228,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         return 0
 
     rows: List[Dict[str, float]] = []
+    detailed_results: List[Dict] = []
 
     for i, (question, gt) in enumerate(samples, start=1):
         chunks = rag.retrieve(question, top_k=args.top_k, mission=args.mission)
@@ -249,9 +253,19 @@ def main(argv: Optional[List[str]] = None) -> int:
         if result.metrics:
             rows.append(result.metrics)
 
+        detailed_results.append({
+            "sample": i,
+            "question": question,
+            "ground_truth": gt,
+            "answer": answer,
+            "retrieved_chunks": len(chunks),
+            "scores": result.metrics,
+            "error": result.error,
+        })
+
     # Aggregate
+    agg: Dict[str, float] = {}
     if rows:
-        agg: Dict[str, float] = {}
         for k in rows[0].keys():
             vals = [r.get(k) for r in rows if r.get(k) is not None]
             if vals:
@@ -260,6 +274,24 @@ def main(argv: Optional[List[str]] = None) -> int:
         print("\n=== Aggregate (mean) ===")
         for k, v in agg.items():
             print(f"{k}: {v:.3f}")
+
+    # Save results to JSON
+    output_data = {
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "config": {
+            "dataset": args.dataset,
+            "mission": args.mission,
+            "top_k": args.top_k,
+            "answer_model": args.answer_model,
+            "eval_llm_model": args.eval_llm_model,
+        },
+        "results": detailed_results,
+        "aggregate": agg,
+    }
+
+    with open(args.output, "w", encoding="utf-8") as f:
+        json.dump(output_data, f, indent=2, ensure_ascii=False)
+    print(f"\nResults saved to {args.output}")
 
     return 0
 

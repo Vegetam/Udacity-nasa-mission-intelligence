@@ -4,18 +4,46 @@
 #   Q: <question>
 #   GT: <optional short expected answer / key points>
 # Blank lines separate samples.
+#
+# Categories covered: overview, crew, technical, timeline, emergency, disaster analysis
+# Missions covered: Apollo 11, Apollo 13, Challenger (STS-51L)
 
-Q: What were the main problems Apollo 13 encountered after launch, and what immediate actions did the crew and Mission Control take?
-GT: Oxygen tank failure/explosion led to loss of oxygen and electrical power; crew powered down the Command Module, used the Lunar Module as a lifeboat, and focused on conserving power/consumables while planning a free-return trajectory.
+# --- Question 1 [Category: Crew | Mission: Apollo 11] ---
+Q: Who were the crew members of Apollo 11, and what role did each astronaut serve during the mission?
+GT: Neil Armstrong was the Commander, Michael Collins was the Command Module Pilot, and Buzz Aldrin was the Lunar Module Pilot. Armstrong and Aldrin descended to the lunar surface while Collins remained in orbit aboard the Command Module Columbia.
 
-Q: How did the Apollo 13 crew address the carbon dioxide buildup problem, and what equipment did they improvise?
-GT: They used a makeshift adapter to connect Command Module LiOH canisters to the Lunar Module system (the “mailbox” style workaround) to scrub CO2.
+# --- Question 2 [Category: Overview | Mission: Apollo 11] ---
+Q: What was the primary objective of the Apollo 11 mission, and what were the key milestones achieved?
+GT: The primary objective was to perform a crewed lunar landing and return safely to Earth. Key milestones included lunar orbit insertion, landing at the Sea of Tranquility, the first human moonwalk (EVA), collection of lunar samples, and successful splashdown in the Pacific Ocean.
 
-Q: During Apollo 11, what were the descent and landing issues mentioned for the Lunar Module, and how were they handled?
-GT: Computer alarms and limited fuel/landing site hazards were managed via guidance/computer procedures and manual flying to a safer landing area; callouts included remaining fuel time.
+# --- Question 3 [Category: Technical | Mission: Apollo 11] ---
+Q: What computer alarms occurred during the Apollo 11 Lunar Module descent, and how were they resolved?
+GT: During descent, the Lunar Module computer triggered 1202 and 1201 program alarms indicating executive overflow (the computer was overloaded with tasks). Mission Control in Houston confirmed the alarms were safe to continue past, as the computer was correctly prioritizing critical guidance tasks and shedding lower-priority ones.
 
-Q: In the Challenger (STS-51L) accident analysis, what component failure is most associated with the cold-weather launch conditions, and why did temperature matter?
-GT: Solid Rocket Booster joint O-ring seal failure (and joint rotation/blow-by) is linked with low temperatures reducing O-ring resiliency and sealing performance.
+# --- Question 4 [Category: Emergency | Mission: Apollo 13] ---
+Q: What caused the oxygen tank explosion on Apollo 13, and what were the immediate effects on the spacecraft?
+GT: An oxygen tank explosion in the Service Module (tank No. 2) led to a rapid loss of oxygen and electrical power. The explosion also damaged the second oxygen tank and crippled fuel cells, forcing the crew to shut down the Command Module and use the Lunar Module as a lifeboat for the return journey.
 
-Q: What communications or procedural challenges show up repeatedly in mission operations transcripts during time-critical phases (e.g., launch, landing, emergencies)?
-GT: High workload, rapid callouts, strict checklist discipline, concise comm loops, and frequent confirmations/reads-backs; difficulty maintaining shared situational awareness under time pressure.
+# --- Question 5 [Category: Timeline | Mission: Apollo 13] ---
+Q: What was the sequence of key events during the Apollo 13 emergency from the initial explosion to the safe return of the crew?
+GT: The explosion occurred approximately 56 hours into the mission during a cryo stir. The crew powered down the Command Module and transferred to the Lunar Module as a lifeboat. They performed a free-return trajectory burn around the Moon, followed by a course-correction burn. The crew improvised a CO2 scrubber using Command Module lithium hydroxide canisters. Before re-entry, they jettisoned the Service Module and Lunar Module, powered up the Command Module, and splashed down safely in the Pacific Ocean.
+
+# --- Question 6 [Category: Crew | Mission: Apollo 13] ---
+Q: Who were the crew members of Apollo 13, and how did they divide responsibilities during the emergency?
+GT: The crew consisted of Commander Jim Lovell, Command Module Pilot Jack Swigert, and Lunar Module Pilot Fred Haise. During the emergency, the crew worked together to power down systems, manage consumables, and operate the Lunar Module as a lifeboat. Lovell coordinated with Mission Control, while the crew shared duties monitoring systems, performing burns, and managing the improvised CO2 scrubber.
+
+# --- Question 7 [Category: Disaster Analysis | Mission: Challenger] ---
+Q: What was the root cause of the Challenger (STS-51L) disaster, and what role did the O-ring seals play?
+GT: The root cause was the failure of an O-ring seal in the right Solid Rocket Booster field joint. Cold launch-day temperatures (around 36 degrees Fahrenheit) reduced O-ring resiliency, preventing a proper seal. Hot combustion gases blew past the failed joint (blow-by), leading to structural failure of the external tank and the breakup of the vehicle 73 seconds after launch.
+
+# --- Question 8 [Category: Overview | Mission: Challenger] ---
+Q: What was the Challenger STS-51L mission, and what were its planned objectives before the disaster occurred?
+GT: STS-51L was a Space Shuttle Challenger mission launched on January 28, 1986. The crew of seven included teacher Christa McAuliffe as part of the Teacher in Space Project. Planned objectives included deploying a Tracking and Data Relay Satellite (TDRS) and conducting the Comet Halley Active Monitoring Program (CHAMP). The mission ended 73 seconds after launch due to the structural breakup of the vehicle.
+
+# --- Question 9 [Category: Technical | Mission: Apollo 13] ---
+Q: How did the Apollo 13 crew address the carbon dioxide buildup problem in the Lunar Module, and what equipment did they improvise?
+GT: The Lunar Module's lithium hydroxide canisters were insufficient for three crew members. Mission Control devised a procedure to adapt the square Command Module LiOH canisters to fit the round Lunar Module environmental system using plastic bags, cardboard, suit hoses, and tape. This improvised device, nicknamed the "mailbox," successfully scrubbed excess CO2 from the cabin air.
+
+# --- Question 10 [Category: Timeline | Mission: Challenger] ---
+Q: What was the timeline of events during the Challenger STS-51L launch sequence leading up to the vehicle breakup?
+GT: The Solid Rocket Boosters ignited and the shuttle lifted off. Within the first seconds, puffs of black smoke appeared at the right SRB aft field joint indicating O-ring blow-by. At approximately 59 seconds a flame appeared on the right SRB near the aft joint. The flame grew and impinged on the external tank. At about 73 seconds into flight the external tank failed structurally, leading to the aerodynamic breakup of the orbiter and loss of the vehicle and crew.

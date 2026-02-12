@@ -1,0 +1,136 @@
+{
+  "timestamp": "2026-02-12T19:45:56.469001+00:00",
+  "config": {
+    "dataset": "evaluation_dataset.txt",
+    "mission": "All",
+    "top_k": 6,
+    "answer_model": "gpt-5.1-chat-latest",
+    "eval_llm_model": "gpt-4o-mini"
+  },
+  "results": [
+    {
+      "sample": 1,
+      "question": "Who were the crew members of Apollo 11, and what role did each astronaut serve during the mission?",
+      "ground_truth": "Neil Armstrong was the Commander, Michael Collins was the Command Module Pilot, and Buzz Aldrin was the Lunar Module Pilot. Armstrong and Aldrin descended to the lunar surface while Collins remained in orbit aboard the Command Module Columbia.",
+      "answer": "The Apollo 11 crew consisted of three astronauts, each assigned a specific spacecraft role:\n\n• **Neil A. Armstrong – Commander (CDR)**. Identified as the Commander in multiple sources, including the mission summary: “Neil A. Armstrong, Commander” [Snippet 1], [Snippet 2].\n\n• **Michael Collins – Command Module Pilot (CMP)**. Listed as “Michael Collins, Command Module Pilot” [Snippet 1] and “Michael Collins, Command Module (CM) Pilot” [Snippet 2].\n\n• **Edwin E. Aldrin, Jr. – Lunar Module Pilot (LMP)**. Cited as the “Lunar Module Pilot” [Snippet 1] and “Lunar Module (LM) Pilot” [Snippet 2].\n\nThese roles correspond to their responsibilities: Armstrong commanded the mission, Collins operated and remained with the Command Module, and Aldrin operated the Lunar Module alongside Armstrong.",
+      "retrieved_chunks": 6,
+      "scores": {
+        "faithfulness": 0.7272727272727273,
+        "answer_relevancy": 0.8730765890249872
+      },
+      "error": null
+    },
+    {
+      "sample": 2,
+      "question": "What was the primary objective of the Apollo 11 mission, and what were the key milestones achieved?",
+      "ground_truth": "The primary objective was to perform a crewed lunar landing and return safely to Earth. Key milestones included lunar orbit insertion, landing at the Sea of Tranquility, the first human moonwalk (EVA), collection of lunar samples, and successful splashdown in the Pacific Ocean.",
+      "answer": "The **primary objective** of Apollo 11 was **to perform a manned lunar landing and return the crew safely to Earth**. This is stated explicitly in multiple places, such as the mission summary: *“The purpose of the Apollo 11 mission was to land men on the lunar surface and to return them safely to earth.”* [Snippet 4]. It is also defined as the single primary objective in the mission requirements: *“to perform a manned lunar landing and return safely to earth.”* [Snippet 1].\n\nKey milestones achieved, as recorded in the provided context, include:\n\n• **Successful launch** from Kennedy Space Center on July 16, 1969, at 8:32 a.m. EST [Snippet 4].\n\n• **Earth‑orbit checkout followed by Translunar Injection**, with the spacecraft/S‑IVB injected into the translunar trajectory after roughly 2.5 hours in parking orbit [Snippet 5].\n\n• **Only one midcourse correction**, performed at approximately 27 hours GET during translunar coast [Snippet 4].\n\n• **Lunar orbit insertion** at approximately 76 hours GET, followed two revolutions later by the circularization maneuver [Snippet 4; Snippet 6].\n\n• **Execution of the first manned lunar landing**, meeting the national goal of landing men on the Moon and returning them safely before the end of the decade [Snippet 2].\n\n• **Deployment of lunar surface experiments and sample collection**, including three basic experiment packages and lunar material sampling [Snippet 5].\n\n• **Recovery and quarantine operations**, including arrival of samples and the crew in the Mobile Quarantine Facility in Houston on July 26–28, 1969 [Snippet 1].\n\nAll of these milestones collectively demonstrate that the mission’s primary objective was achieved, and the mission met or exceeded most of its planned secondary objectives as well [Snippet 3].",
+      "retrieved_chunks": 6,
+      "scores": {
+        "faithfulness": 0.36363636363636365,
+        "answer_relevancy": 0.847892860152691
+      },
+      "error": null
+    },
+    {
+      "sample": 3,
+      "question": "What computer alarms occurred during the Apollo 11 Lunar Module descent, and how were they resolved?",
+      "ground_truth": "During descent, the Lunar Module computer triggered 1202 and 1201 program alarms indicating executive overflow (the computer was overloaded with tasks). Mission Control in Houston confirmed the alarms were safe to continue past, as the computer was correctly prioritizing critical guidance tasks and shedding lower-priority ones.",
+      "answer": "During the Apollo 11 Lunar Module descent, the guidance computer generated several “Executive overflow” alarms—specifically the 1201 and 1202 alarms.\n\nThe sequence documented in the context shows:\n\n• A 1202 alarm occurred at 102:38:22 during powered descent [Snippet 5].  \n• A second 1202 alarm followed at 102:39:02 [Snippet 5].  \n• A 1201 alarm occurred at 102:42:18 [Snippet 5].\n\nAccording to the mission assessment, these Executive overflow alarms were later understood to be normal for the conditions of the descent and indicated correct computer behavior rather than a malfunction [Snippet 1]. The computer was overloaded but continued performing essential navigation tasks, and preflight decisions established that these bailout‑type alarms would not automatically terminate the landing attempt as long as proper navigation outputs were maintained [Snippet 2].\n\nMission control evaluated the alarms in real time and determined that critical guidance functions were intact; therefore, they instructed the crew to continue the descent [Snippet 2].\n\nIn summary:  \n• Alarms: 1202 (multiple) and 1201 Executive overflow alarms.  \n• Cause: Guidance computer load conditions during descent, now known to be normal for the situation [Snippet 1].  \n• Resolution: Mission control confirmed continued correct navigation performance and cleared the crew to proceed with landing [Snippet 2].",
+      "retrieved_chunks": 6,
+      "scores": {
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.8293998131682772
+      },
+      "error": null
+    },
+    {
+      "sample": 4,
+      "question": "What caused the oxygen tank explosion on Apollo 13, and what were the immediate effects on the spacecraft?",
+      "ground_truth": "An oxygen tank explosion in the Service Module (tank No. 2) led to a rapid loss of oxygen and electrical power. The explosion also damaged the second oxygen tank and crippled fuel cells, forcing the crew to shut down the Command Module and use the Lunar Module as a lifeboat for the return journey.",
+      "answer": "The provided context does **not** describe the cause of the Apollo 13 oxygen tank explosion, nor does it give any direct account of the immediate post‑explosion effects on the spacecraft.  \n\nAll available snippets focus on **post‑incident operations** such as  \n- CO₂ removal using CM lithium‑hydroxide canisters in the LM [Snippet 1],  \n- spacecraft consumables status (oxygen, water, cabin pressure) [Snippet 1, Snippet 3],  \n- discussions of **helium tank burst‑disk behavior** in the service module (unrelated to the oxygen tank explosion) [Snippet 2, Snippet 5],  \n- vehicle mass and propellant margins [Snippet 4], and  \n- general passive thermal control observations [Snippet 5].  \n\nNone of the snippets discuss:  \n- the root cause of the oxygen tank failure,  \n- the sequence of events during the explosion, or  \n- the immediate functional losses (power, oxygen, propulsion) that followed.\n\nBecause the cause and immediate effects are **not present in the provided context**, I cannot answer the question accurately under the rules.\n\nIf you can provide context that specifically covers the Apollo 13 oxygen tank explosion or troubleshooting logs around the event, I can give a precise, sourced answer.",
+      "retrieved_chunks": 6,
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0
+      },
+      "error": null
+    },
+    {
+      "sample": 5,
+      "question": "What was the sequence of key events during the Apollo 13 emergency from the initial explosion to the safe return of the crew?",
+      "ground_truth": "The explosion occurred approximately 56 hours into the mission during a cryo stir. The crew powered down the Command Module and transferred to the Lunar Module as a lifeboat. They performed a free-return trajectory burn around the Moon, followed by a course-correction burn. The crew improvised a CO2 scrubber using Command Module lithium hydroxide canisters. Before re-entry, they jettisoned the Service Module and Lunar Module, powered up the Command Module, and splashed down safely in the Pacific Ocean.",
+      "answer": "The provided context covers **only portions of the mid‑mission troubleshooting, course‑correction work, power‑down strategy, and the final return phase** of Apollo 13. It does **not** include the initial service‑module explosion or the earliest emergency actions, so a complete sequence from explosion to landing cannot be produced strictly from these snippets.\n\nBelow is the **most complete event sequence possible using ONLY the supplied context**:\n\n• **Mid‑mission trajectory planning after the emergency**  \n  Flight controllers passed the crew a **pericynthion‑plus‑2‑hour maneuver**, intended mainly as a “speed‑up” burn to bring Apollo 13 home earlier than a passive free‑return trajectory would allow. This burn was scheduled for **79:27 GET** and required **845 ft/s of ΔV** [Snippet 6].\n\n• **LM systems status during the return phase**  \n  As the LM became the primary life‑support and propulsion system after the emergency, Mission Control tracked remaining consumables: **50.6 lb of LM oxygen**, **300 lb of LM water**, a shared cabin atmosphere through the open tunnel, and stable pressures in both spacecraft [Snippet 6]. Controllers also focused on power‑down procedures to conserve electrical power and coolant water [Snippet 6].\n\n• **Major LM DPS burn for return trajectory correction**  \n  Near **79:23 GET**, the crew performed a significant **Descent Propulsion System (DPS)** burn from the LM “Aquarius.” Mission Control confirmed ignition, monitored thrust (“40 percent”), and reported stable attitude and nominal LM performance throughout the burn [Snippet 5].  \n  Shutdown was called by Commander Jim Lovell at **79:32 GET** [Snippet 5].\n\n• **Later‑mission LM power‑down and CO₂ management**  \n  After the burn, the LM continued operating in a reduced‑power configuration. Telemetry showed stable consumables, low CO₂ (~0.4 mmHg), and a typical LM electrical load of **10–12 amps** [Snippet 3]. All three astronauts were reported resting during this period [Snippet 3].\n\n• **Final return and pre‑entry tracking**  \n  Very late in the mission, Mission Control tracked the LM and CM as they closed in on Earth. At **141:41 GET**, Apollo 13 was **97,030 nautical miles** from Earth, with a velocity of **18,504 ft/s** [Snippet 2].  \n  At **141:44 GET**, the spacecraft was **9,102 nautical miles** from Earth, and landing was estimated to be **~1 hour 10 minutes** away. Recovery forces and helicopter crews were already staged for splashdown operations [Snippet 2].\n\nBecause the context does **not** contain the explosion, the immediate post‑explosion actions, the transfer to the LM, or the final splashdown itself, a full beginning‑to‑end emergency timeline cannot be produced.\n\nIf you provide additional excerpts covering earlier mission phases, I can construct the complete sequence.",
+      "retrieved_chunks": 6,
+      "scores": {
+        "faithfulness": 0.4,
+        "answer_relevancy": 0.6829439023928222
+      },
+      "error": null
+    },
+    {
+      "sample": 6,
+      "question": "Who were the crew members of Apollo 13, and how did they divide responsibilities during the emergency?",
+      "ground_truth": "The crew consisted of Commander Jim Lovell, Command Module Pilot Jack Swigert, and Lunar Module Pilot Fred Haise. During the emergency, the crew worked together to power down systems, manage consumables, and operate the Lunar Module as a lifeboat. Lovell coordinated with Mission Control, while the crew shared duties monitoring systems, performing burns, and managing the improvised CO2 scrubber.",
+      "answer": "Based on the provided context, the Apollo 13 crew consisted of three astronauts:\n\n• Commander (CDR): James A. (Jim) Lovell, Jr. [Snippet 1]  \n• Command Module Pilot (CMP): John L. (Jack) Swigert, Jr. [Snippet 1]  \n• Lunar Module Pilot (LMP): Fred W. Haise, Jr. [Snippet 1]\n\nDivision of responsibilities during the mission — including the emergency — is implied through their defined crew roles:\n\n• The Commander (Lovell) acted as overall mission lead, coordinating spacecraft operations and speaking frequently for the crew. His participation in LM guidance alignment reporting is shown when “Here are the gimbal angles…” is delivered from Aquarius, indicating his active role managing LM systems during the contingency return [Snippet 6].\n\n• The Command Module Pilot (Swigert) normally operated the Command Module (Odyssey). During the emergency, the transcript shows CAPCOM calling Odyssey for command resets and power‑down steps (“Odyssey, Houston. We need a command reset… power down the IMU…”), indicating continued CMP responsibility for managing the powered‑down CSM systems [Snippet 6].\n\n• The Lunar Module Pilot (Haise) supported LM operations. The context shows the LM (Aquarius) functioning as the primary spacecraft during the return, and Haise is identified as playing roles such as providing out-the-window descriptions earlier in the mission [Snippet 4], consistent with his LM systems duties.\n\nThe context does not provide a detailed procedural breakdown of each astronaut’s emergency‑specific task list, but it clearly identifies their roles and shows that:\n\n• Lovell and Haise operated within the LM (“Those angles being read back from Aquarius…” [Snippet 6]).  \n• Swigert maintained responsibilities for Odyssey when required (“Odyssey, Houston…” [Snippet 6]).\n\nIf you need more detail on specific actions taken by each crewmember during the oxygen‑tank failure and subsequent procedures, please provide additional documents.",
+      "retrieved_chunks": 6,
+      "scores": {
+        "faithfulness": 0.23076923076923078,
+        "answer_relevancy": 0.8102804911449853
+      },
+      "error": null
+    },
+    {
+      "sample": 7,
+      "question": "What was the root cause of the Challenger (STS-51L) disaster, and what role did the O-ring seals play?",
+      "ground_truth": "The root cause was the failure of an O-ring seal in the right Solid Rocket Booster field joint. Cold launch-day temperatures (around 36 degrees Fahrenheit) reduced O-ring resiliency, preventing a proper seal. Hot combustion gases blew past the failed joint (blow-by), leading to structural failure of the external tank and the breakup of the vehicle 73 seconds after launch.",
+      "answer": "I do not have any CONTEXT snippets about the Space Shuttle Challenger (STS‑51L) mission or its failure. All provided snippets concern Apollo 11 hardware anomalies (e.g., thruster coil issues, solenoid valve contamination, cryogenic heater failures, odors in the docking tunnel, and circuit breaker damage) and contain **no information** about the Space Shuttle program or the Challenger accident.\n\nBecause the required evidence is absent, I cannot provide a sourced, context‑grounded answer.\n\nIf you can supply Challenger‑specific context documents, or narrow the question to Apollo 11 (the only mission present in the snippets), I can answer accordingly.",
+      "retrieved_chunks": 6,
+      "scores": {
+        "faithfulness": 0.8571428571428571,
+        "answer_relevancy": 0.0
+      },
+      "error": null
+    },
+    {
+      "sample": 8,
+      "question": "What was the Challenger STS-51L mission, and what were its planned objectives before the disaster occurred?",
+      "ground_truth": "STS-51L was a Space Shuttle Challenger mission launched on January 28, 1986. The crew of seven included teacher Christa McAuliffe as part of the Teacher in Space Project. Planned objectives included deploying a Tracking and Data Relay Satellite (TDRS) and conducting the Comet Halley Active Monitoring Program (CHAMP). The mission ended 73 seconds after launch due to the structural breakup of the vehicle.",
+      "answer": "The Challenger STS‑51L mission was the 10th flight of the orbiter Challenger and the 25th launch of the Space Transportation System [Snippet 1]. It included NASA’s first private‑citizen participant, teacher Christa McAuliffe, flying under the spaceflight participation program [Snippet 1].\n\nPlanned objectives before the accident included:\n\n• **Primary objective: Deploy the second Tracking and Data Relay Satellite (TDRS).**  \n  Launch control described this as the mission’s *prime objective* [Snippet 5]. The satellite was to be placed in low Earth orbit and then boosted to geosynchronous orbit by an Inertial Upper Stage (IUS) approximately 10 hours after deployment [Snippet 5].\n\n• **Orbital operations to support TDRS activation.**  \n  The IUS was to raise the satellite to its final orbit using solid‑rocket motor stages built under Air Force contract [Snippet 5].\n\n• **Standard shuttle mission timeline.**  \n  Mission planners noted that TDRS deployment would occur about 10 hours after launch [Snippet 5], consistent with normal payload‑deployment operations.\n\nThe mission carried a seven‑person crew: Commander Francis “Dick” Scobie, Pilot Michael Smith, Mission Specialists Judy Resnick, Ellison Onizuka, and Ronald McNair, plus Payload Specialist Greg Jarvis and Teacher‑in‑Space participant Christa McAuliffe [Snippet 1].\n\nThese objectives were never completed due to the vehicle breakup approximately one and a half minutes after launch, as later reported in the post‑accident briefing [Snippet 6].",
+      "retrieved_chunks": 6,
+      "scores": {
+        "faithfulness": 0.4375,
+        "answer_relevancy": 0.7760387612963173
+      },
+      "error": null
+    },
+    {
+      "sample": 9,
+      "question": "How did the Apollo 13 crew address the carbon dioxide buildup problem in the Lunar Module, and what equipment did they improvise?",
+      "ground_truth": "The Lunar Module's lithium hydroxide canisters were insufficient for three crew members. Mission Control devised a procedure to adapt the square Command Module LiOH canisters to fit the round Lunar Module environmental system using plastic bags, cardboard, suit hoses, and tape. This improvised device, nicknamed the \"mailbox,\" successfully scrubbed excess CO2 from the cabin air.",
+      "answer": "The Apollo 13 crew managed rising carbon dioxide levels in the Lunar Module by adapting their lithium‑hydroxide scrubbing system and adding Command Module canisters to an improvised adaptor.\n\nAccording to the mission commentary, the crew had already built a “homemade device” and **added two Command Module lithium‑hydroxide canisters to it**, which successfully reduced CO₂ partial pressure from slightly over 1 mm Hg down to 0.1 mm Hg [Snippet 2]. This improvised assembly was their primary means of keeping CO₂ at safe levels after the LM’s own canisters began to saturate.\n\nMission Control also passed up a monitoring procedure instructing the crew to **switch to a backup LiOH canister when onboard readings reached 15 mm Hg partial pressure** [Snippet 5].\n\nIn summary:\n• The crew constructed an improvised adaptor (“homemade device”) to mate Command Module LiOH canisters to the LM’s environmental control path [Snippet 2].  \n• They used this device to bring CO₂ levels down significantly [Snippet 2].  \n• They were also given procedures for monitoring and switching LM canisters as levels rose [Snippet 5].\n\nThese actions formed the core of Apollo 13’s CO₂‑control strategy inside the Lunar Module.",
+      "retrieved_chunks": 6,
+      "scores": {
+        "faithfulness": 0.5,
+        "answer_relevancy": 0.9006612902012723
+      },
+      "error": null
+    },
+    {
+      "sample": 10,
+      "question": "What was the timeline of events during the Challenger STS-51L launch sequence leading up to the vehicle breakup?",
+      "ground_truth": "The Solid Rocket Boosters ignited and the shuttle lifted off. Within the first seconds, puffs of black smoke appeared at the right SRB aft field joint indicating O-ring blow-by. At approximately 59 seconds a flame appeared on the right SRB near the aft joint. The flame grew and impinged on the external tank. At about 73 seconds into flight the external tank failed structurally, leading to the aerodynamic breakup of the orbiter and loss of the vehicle and crew.",
+      "answer": "Based strictly on the provided context, the timeline of events for the STS‑51L launch sequence up to the vehicle breakup can be reconstructed only at a coarse level. The snippets provide specific times for liftoff and the point at which the ascent ceased to be nominal.\n\nKey events:\n\n• The countdown and launch attempts prior to the final day experienced multiple delays due to weather and hardware issues. These included an extended hold at T‑11 hours because of weather on the originally planned day and a scrub the following day due to winds exceeding RTLS limits [Snippet 5]. Final tanking on launch morning was delayed by a failed electronics box, with loading beginning around 4 a.m. [Snippet 5].\n\n• Liftoff on the day of the accident was at **11:38 a.m. Eastern Time**. Mission Control states: “We had an apparently nominal lift off this morning at 11:38 Eastern time” [Snippet 6].\n\n• The ascent appeared normal through major early‑ascent milestones. Mission Control reports the vehicle performed the **roll program**, passed **throttle‑down**, and then **throttled back to 104%** without anomalies noted on Mission Control consoles [Snippet 6].\n\n• No anomalous indications were reported from engines or solid rocket boosters prior to the event. The flight director’s console poll detected “no anomalous indications…of problems with the engines or with the SRBs” up to the moment data was lost [Snippet 6].\n\n• A breakup/explosion was observed “at that point” after the throttle‑up to 104%. Tracking crews informed the flight dynamics officer that “the vehicle appeared to have exploded” [Snippet 6].\n\n• The impact point of debris was reported at approximately **28.64° N, 80.28° W** [Snippet 6].\n\n• A public statement later summarized that the explosion occurred “approximately 1 minute and a half after launch” [Snippet 1], consistent with the timing implied by the Mission Control description.\n\nBecause the snippets do not provide finer timestamped ascent telemetry or call‑outs, no more detailed sequence can be reliably constructed from the given context.",
+      "retrieved_chunks": 6,
+      "scores": {
+        "faithfulness": 0.3076923076923077,
+        "answer_relevancy": 0.695198767480126
+      },
+      "error": null
+    }
+  ],
+  "aggregate": {
+    "faithfulness": 0.5324013486513486,
+    "answer_relevancy": 0.6415492474861478
+  }
+}
